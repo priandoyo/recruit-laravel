@@ -1,5 +1,17 @@
 # Recruit Laravel – Recruitment Status Checker
 
+![Recruit Laravel Application](https://raw.githubusercontent.com/priandoyo/recruit-laravel/main/image.png)
+
+*Illustration: A Laravel-based recruitment application demonstrating applicant status checking using SQLite.*
+
+A simple database-driven recruitment application built with **PHP and Laravel 12**. This project demonstrates how to develop and run a Laravel web application using GitHub, GitHub Codespaces, Composer, and SQLite.
+
+The application allows applicants to check their recruitment results by entering their names. It retrieves applicant information from an SQLite database and displays their university and recruitment status.
+
+The project is designed as a practical learning exercise for understanding PHP, Laravel, MVC architecture, database migrations, Eloquent ORM, Blade templates, and cloud-based development.
+
+---
+
 A simple database-driven recruitment application built with **PHP and Laravel 12**. This project demonstrates how to develop and run a Laravel web application using GitHub, GitHub Codespaces, Composer, and SQLite.
 
 The application allows applicants to check their recruitment results by entering their names. It retrieves applicant information from an SQLite database and displays their university and recruitment status.
